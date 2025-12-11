@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+
+venv/
+
+.vscode/
+.idea/
+
+*.h5
+*.tflite
+*.pb
+saved_model/
+
+.DS_Store
+Thumbs.db
